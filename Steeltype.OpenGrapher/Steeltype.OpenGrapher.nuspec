@@ -7,7 +7,7 @@
     <authors>Steeltype</authors>
     <requireLicenseAcceptance>false</requireLicenseAcceptance>
     <license type="expression">MIT</license>
-    <projectUrl>https://github.com/tfujii/Steeltype.OpenGrapher/</projectUrl>
+    <projectUrl>https://github.com/Steeltype/Steeltype.OpenGrapher/</projectUrl>
     <Description>A simple library for parsing OpenGraph metadata from HTML pages.</Description>
     <releaseNotes>Summary of changes made in this release of the package.</releaseNotes>
     <copyright>$copyright$</copyright>

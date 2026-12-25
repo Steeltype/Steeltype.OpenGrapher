@@ -1,7 +1,7 @@
 # Steeltype.OpenGrapher
 Simple library for parsing OpenGraph metadata from HTML pages.
 
-[![.NET](https://github.com/tfujii/Steeltype.OpenGrapher/actions/workflows/dotnet.yml/badge.svg)](https://github.com/tfujii/Steeltype.OpenGrapher/actions/workflows/dotnet.yml)
+[![.NET](https://github.com/Steeltype/Steeltype.OpenGrapher/actions/workflows/dotnet.yml/badge.svg)](https://github.com/Steeltype/Steeltype.OpenGrapher/actions/workflows/dotnet.yml)
 
 # Use:
 ```C#
