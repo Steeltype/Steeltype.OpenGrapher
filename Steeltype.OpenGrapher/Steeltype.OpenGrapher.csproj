@@ -9,14 +9,14 @@
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <EnableNETAnalyzers>True</EnableNETAnalyzers>
     <AnalysisLevel>latest</AnalysisLevel>
-    <PackageProjectUrl>https://github.com/tfujii/Steeltype.OpenGrapher</PackageProjectUrl>
+    <PackageProjectUrl>https://github.com/Steeltype/Steeltype.OpenGrapher</PackageProjectUrl>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <Description>A simple library for parsing OpenGraph metadata from HTML pages.</Description>
     <NeutralLanguage>en-US</NeutralLanguage>
     <PackageTags>opengraph, parser, html, metadata</PackageTags>
     <Authors>Steeltype</Authors>
     <Copyright>Copyright Steeltype LLC 2021</Copyright>
-    <RepositoryUrl>https://github.com/tfujii/Steeltype.OpenGrapher/</RepositoryUrl>
+    <RepositoryUrl>https://github.com/Steeltype/Steeltype.OpenGrapher/</RepositoryUrl>
     <AssemblyVersion>1.1.1</AssemblyVersion>
     <Version>1.1.1</Version>
   </PropertyGroup>
