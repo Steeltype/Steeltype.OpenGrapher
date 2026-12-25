@@ -50,5 +50,27 @@ namespace Steeltype.OpenGrapher.Tests
 
             Assert.That(deserializedSchema, Is.EqualTo(schema));
         }
+
+        [Test]
+        public async Task ShouldHtmlEncodeOpenGraphOutputAsync()
+        {
+            const string html = "<html><head><meta property=\"og:a&lt;b&gt;&quot;c\" content=\"&lt;b&gt;x&lt;/b&gt; &quot;y&quot; &amp;amp; z\" /></head></html>";
+            var site = await OpenGrapher.LoadAsync(html);
+
+            var output = site.OpenGraphToHTML();
+
+            Assert.That(output.Trim(), Is.EqualTo("<meta property=\"og:a&lt;b&gt;&quot;c\" content=\"&lt;b&gt;x&lt;/b&gt; &quot;y&quot; &amp;amp; z\" />"));
+        }
+
+        [Test]
+        public async Task ShouldHtmlEncodeMetaTagsOutputAsync()
+        {
+            const string html = "<html><head><meta name=\"a&lt;b&gt;&quot;c\" content=\"&lt;b&gt;x&lt;/b&gt; &quot;y&quot; &amp;amp; z\" /></head></html>";
+            var site = await OpenGrapher.LoadAsync(html);
+
+            var output = site.MetaTagsToHTML();
+
+            Assert.That(output, Does.Contain("property=\"a&lt;b&gt;&quot;c\" content=\"&lt;b&gt;x&lt;/b&gt; &quot;y&quot; &amp;amp; z\""));
+        }
     }
 }

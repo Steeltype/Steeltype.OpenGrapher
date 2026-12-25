@@ -4,6 +4,7 @@
     using System.Collections.Generic;
     using System.Diagnostics;
     using System.Linq;
+    using System.Net;
     using System.Text;
     using Steeltype.OpenGrapher.KnownSchemas;
 
@@ -80,8 +81,8 @@
             {
                 foreach (var openGraphValue in openGraphEntry)
                 {
-                    var safeOpenGraphValue = openGraphValue?.Replace("\"", "&quot;");
-                    var outputMetaTag = $"<meta property=\"{ openGraphEntry.Key }\" content=\"{ safeOpenGraphValue }\" />";
+                    var safeOpenGraphValue = WebUtility.HtmlEncode(openGraphValue);
+                    var outputMetaTag = $"<meta property=\"{ WebUtility.HtmlEncode(openGraphEntry.Key) }\" content=\"{ safeOpenGraphValue }\" />";
                     builder.AppendLine(outputMetaTag);
                 }
             }
@@ -112,8 +113,8 @@
             {
                 foreach (var metaTagsValue in metaTagsEntry)
                 {
-                    var safeMetaTagValue = metaTagsValue?.Replace("\"", "&quot;");
-                    var outputMetaTag = $"<meta property=\"{ metaTagsEntry.Key }\" content=\"{ safeMetaTagValue }\" />";
+                    var safeMetaTagValue = WebUtility.HtmlEncode(metaTagsValue);
+                    var outputMetaTag = $"<meta property=\"{ WebUtility.HtmlEncode(metaTagsEntry.Key) }\" content=\"{ safeMetaTagValue }\" />";
                     builder.AppendLine(outputMetaTag);
                 }
             }
